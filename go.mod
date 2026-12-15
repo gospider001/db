@@ -2,7 +2,7 @@ module github.com/gospider007/db
 
 go 1.27.0
 
-require github.com/gospider007/tools v0.0.0-20261123060518-0588e63b1fa6
+require github.com/gospider007/tools v0.0.0-20261215060554-dcd477ad1b9d
 
 require (
 	github.com/andybalholm/brotli v1.3.0 // indirect
